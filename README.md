@@ -1,4 +1,4 @@
-# veridio.io-internship-task
+
 # Veridio.io Internship Project
 
 ## 📌 Project Overview
